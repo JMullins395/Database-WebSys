@@ -1,0 +1,33 @@
+.light-body {
+    width: 200px;
+    height: 600px;
+    background-color: rgb(78, 77, 77);
+    padding-top: 10px;
+}
+
+.light {
+    margin: 10px auto;
+    border-radius: 50%;
+    width: 160px;
+    height: 160px;
+    padding: 10px;
+}
+
+.red-light {
+    background-color: red;
+}
+
+.yellow-light {
+    background-color: yellow;
+}
+
+.green-light {
+    background-color: green;
+}
+
+#light-change {
+    margin-top: 20px;
+    width: 200px;
+    height: 50px;
+    font-size: 20px;
+}
